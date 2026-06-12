@@ -1,0 +1,162 @@
+[
+  {
+    "disease_name": "Diabetes",
+    "symptoms": ["frequent urination", "excessive thirst", "fatigue", "blurred vision"],
+    "common_lab_findings": ["high fasting glucose", "high HbA1c"],
+    "risk_level": "Medium",
+    "description": "A condition where blood sugar levels are higher than normal.",
+    "recommended_action": "Consult a doctor and monitor blood sugar regularly."
+  },
+  {
+    "disease_name": "Anemia",
+    "symptoms": ["fatigue", "weakness", "pale skin", "dizziness"],
+    "common_lab_findings": ["low hemoglobin", "low RBC count"],
+    "risk_level": "Medium",
+    "description": "A condition where the body has low healthy red blood cells.",
+    "recommended_action": "Consult a doctor for iron, B12, or folate evaluation."
+  },
+  {
+    "disease_name": "Thyroid Disorder",
+    "symptoms": ["weight changes", "fatigue", "hair fall", "mood changes", "weight gain"],
+    "common_lab_findings": ["abnormal TSH", "high TSH", "low TSH", "abnormal T3", "abnormal T4"],
+    "risk_level": "Medium",
+    "description": "A condition caused by abnormal thyroid hormone levels.",
+    "recommended_action": "Consult an endocrinologist."
+  },
+  {
+    "disease_name": "High Cholesterol",
+    "symptoms": ["often no symptoms", "chest discomfort", "fatigue"],
+    "common_lab_findings": ["high LDL", "high total cholesterol", "high triglycerides", "low HDL"],
+    "risk_level": "High",
+    "description": "High cholesterol can increase the risk of heart disease.",
+    "recommended_action": "Consult a doctor and follow diet and lifestyle changes."
+  },
+  {
+    "disease_name": "Vitamin B12 Deficiency",
+    "symptoms": ["fatigue", "weakness", "numbness", "tingling", "memory problems"],
+    "common_lab_findings": ["low vitamin B12", "high MCV"],
+    "risk_level": "Medium",
+    "description": "A deficiency that can affect blood and nerve health.",
+    "recommended_action": "Consult a doctor for vitamin testing and supplementation guidance."
+  },
+  {
+    "disease_name": "Iron Deficiency",
+    "symptoms": ["fatigue", "weakness", "pale skin", "dizziness", "shortness of breath"],
+    "common_lab_findings": ["low ferritin", "low serum iron", "low hemoglobin"],
+    "risk_level": "Medium",
+    "description": "A condition caused by low iron levels in the body.",
+    "recommended_action": "Consult a doctor for iron studies and treatment advice."
+  },
+  {
+    "disease_name": "Hypertension",
+    "symptoms": ["headache", "dizziness", "chest discomfort", "blurred vision"],
+    "common_lab_findings": ["high blood pressure"],
+    "risk_level": "High",
+    "description": "A condition where blood pressure remains higher than normal.",
+    "recommended_action": "Monitor blood pressure and consult a doctor."
+  },
+  {
+    "disease_name": "Asthma",
+    "symptoms": ["cough", "breathing difficulty", "wheezing", "chest tightness"],
+    "common_lab_findings": ["low oxygen saturation", "reduced lung function"],
+    "risk_level": "High",
+    "description": "A condition that causes airway narrowing and breathing difficulty.",
+    "recommended_action": "Consult a pulmonologist. Seek emergency care if breathing is severe."
+  },
+  {
+    "disease_name": "Pneumonia",
+    "symptoms": ["fever", "cough", "breathing difficulty", "chest pain", "fatigue"],
+    "common_lab_findings": ["high WBC count", "high CRP", "low oxygen saturation"],
+    "risk_level": "High",
+    "description": "A lung infection that may cause cough, fever, and breathing issues.",
+    "recommended_action": "Consult a doctor immediately, especially if breathing difficulty is present."
+  },
+  {
+    "disease_name": "Dengue",
+    "symptoms": ["high fever", "body pain", "headache", "joint pain", "rash", "fatigue"],
+    "common_lab_findings": ["low platelet count", "low WBC count"],
+    "risk_level": "High",
+    "description": "A mosquito-borne viral infection that can reduce platelet count.",
+    "recommended_action": "Consult a doctor and monitor platelet count."
+  },
+  {
+    "disease_name": "Malaria",
+    "symptoms": ["fever", "chills", "sweating", "headache", "fatigue"],
+    "common_lab_findings": ["low hemoglobin", "positive malaria parasite test"],
+    "risk_level": "High",
+    "description": "A mosquito-borne infection causing fever and chills.",
+    "recommended_action": "Consult a doctor for malaria testing and treatment."
+  },
+  {
+    "disease_name": "Kidney Disease",
+    "symptoms": ["fatigue", "swelling", "frequent urination", "loss of appetite", "nausea"],
+    "common_lab_findings": ["high creatinine", "high urea", "low eGFR"],
+    "risk_level": "High",
+    "description": "A condition where kidney function is reduced.",
+    "recommended_action": "Consult a nephrologist."
+  },
+  {
+    "disease_name": "Liver Disease",
+    "symptoms": ["fatigue", "nausea", "yellow skin", "abdominal pain", "loss of appetite"],
+    "common_lab_findings": ["high SGPT", "high SGOT", "high bilirubin"],
+    "risk_level": "High",
+    "description": "A condition affecting liver function.",
+    "recommended_action": "Consult a hepatologist or physician."
+  },
+  {
+    "disease_name": "Vitamin D Deficiency",
+    "symptoms": ["fatigue", "bone pain", "muscle weakness", "low mood"],
+    "common_lab_findings": ["low vitamin D"],
+    "risk_level": "Low",
+    "description": "A deficiency that may affect bones, muscles, and energy levels.",
+    "recommended_action": "Consult a doctor for vitamin D testing and supplementation advice."
+  },
+  {
+    "disease_name": "PCOS",
+    "symptoms": ["irregular periods", "weight gain", "acne", "hair growth", "hair fall"],
+    "common_lab_findings": ["high androgen levels", "insulin resistance"],
+    "risk_level": "Medium",
+    "description": "A hormonal condition affecting menstrual cycle and metabolism.",
+    "recommended_action": "Consult a gynecologist or endocrinologist."
+  },
+  {
+    "disease_name": "Urinary Tract Infection",
+    "symptoms": ["burning urination", "frequent urination", "lower abdominal pain", "fever"],
+    "common_lab_findings": ["pus cells in urine", "positive urine culture"],
+    "risk_level": "Medium",
+    "description": "An infection in the urinary tract.",
+    "recommended_action": "Consult a doctor for urine testing and treatment."
+  },
+  {
+    "disease_name": "Typhoid",
+    "symptoms": ["fever", "headache", "abdominal pain", "weakness", "loss of appetite"],
+    "common_lab_findings": ["positive widal test", "low WBC count"],
+    "risk_level": "Medium",
+    "description": "A bacterial infection that can cause prolonged fever and weakness.",
+    "recommended_action": "Consult a doctor for proper testing and antibiotics."
+  },
+  {
+    "disease_name": "Migraine",
+    "symptoms": ["headache", "nausea", "vomiting", "sensitivity to light", "dizziness"],
+    "common_lab_findings": ["usually normal lab findings"],
+    "risk_level": "Low",
+    "description": "A neurological condition causing repeated headaches.",
+    "recommended_action": "Consult a doctor if headaches are frequent or severe."
+  },
+  {
+    "disease_name": "Gastritis",
+    "symptoms": ["abdominal pain", "nausea", "vomiting", "loss of appetite", "burning sensation"],
+    "common_lab_findings": ["usually normal lab findings"],
+    "risk_level": "Low",
+    "description": "Inflammation of the stomach lining.",
+    "recommended_action": "Consult a doctor if symptoms persist."
+  },
+  {
+    "disease_name": "Coronary Artery Disease",
+    "symptoms": ["chest pain", "chest discomfort", "shortness of breath", "fatigue", "sweating"],
+    "common_lab_findings": ["high LDL", "high cholesterol", "abnormal ECG"],
+    "risk_level": "High",
+    "description": "A heart-related condition caused by reduced blood flow to the heart.",
+    "recommended_action": "Seek medical evaluation urgently, especially with chest pain."
+  }
+]

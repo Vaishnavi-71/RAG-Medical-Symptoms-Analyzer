@@ -1,0 +1,21 @@
+PATIENT LAB REPORT
+
+Patient Name: Demo Patient
+Age: 32
+Gender: Female
+
+Complete Blood Count
+
+Hemoglobin: 9.5 g/dL
+RBC Count: 3.8 million/uL
+WBC Count: 7200 /uL
+Platelets: 250000 /uL
+
+Symptoms:
+Fatigue
+Weakness
+Dizziness
+Pale Skin
+
+Doctor Notes:
+Patient complains of tiredness and weakness for the last few weeks.
